@@ -1,7 +1,7 @@
 metadata:
   schema_version: 1
   generated_by: free-ai-model-router
-  generated_at: '2026-12-25T12:10:03.053423+00:00'
+  generated_at: '2026-12-26T11:39:53.155907+00:00'
   source_output: output/free-router-catalog.json
   route_count: 6
   secrets_policy: api keys are referenced by env var name only
@@ -53,11 +53,11 @@ routes:
   - provider: openrouter
     model: liquid/lfm-3-1.7b:free
   - provider: openrouter
+    model: nvidia/nemotron-3.5-super-vl:free
+  - provider: openrouter
+    model: particle-ai/particle-1:free
+  - provider: openrouter
     model: prime-intellect/intellect-4:free
-  - provider: openrouter
-    model: recursive/flint-v1.1:free
-  - provider: openrouter
-    model: ~recursive/flint-latest:free
   - provider: deepseek2api
     model: deepseek-v4-flash
   - provider: deepseek2api
@@ -66,11 +66,11 @@ routes:
   - provider: openrouter
     model: prime-intellect/intellect-4:free
   - provider: openrouter
-    model: ~recursive/flint-latest:free
-  - provider: openrouter
-    model: recursive/flint-v1.1:free
-  - provider: openrouter
     model: liquid/lfm-3-1.7b:free
+  - provider: openrouter
+    model: particle-ai/particle-1:free
+  - provider: openrouter
+    model: nvidia/nemotron-3.5-super-vl:free
   - provider: deepseek2api
     model: deepseek-v4-flash
   - provider: deepseek2api
@@ -79,11 +79,11 @@ routes:
   - provider: openrouter
     model: liquid/lfm-3-1.7b:free
   - provider: openrouter
+    model: nvidia/nemotron-3.5-super-vl:free
+  - provider: openrouter
+    model: particle-ai/particle-1:free
+  - provider: openrouter
     model: prime-intellect/intellect-4:free
-  - provider: openrouter
-    model: recursive/flint-v1.1:free
-  - provider: openrouter
-    model: ~recursive/flint-latest:free
   - provider: deepseek2api
     model: deepseek-v4-flash
   - provider: deepseek2api
@@ -92,11 +92,11 @@ routes:
   - provider: openrouter
     model: prime-intellect/intellect-4:free
   - provider: openrouter
-    model: ~recursive/flint-latest:free
-  - provider: openrouter
-    model: recursive/flint-v1.1:free
-  - provider: openrouter
     model: liquid/lfm-3-1.7b:free
+  - provider: openrouter
+    model: particle-ai/particle-1:free
+  - provider: openrouter
+    model: nvidia/nemotron-3.5-super-vl:free
   - provider: deepseek2api
     model: deepseek-v4-flash
   - provider: deepseek2api
